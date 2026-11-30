@@ -11,7 +11,7 @@ I’m currently working on:<br>Full-stack web development projects involving Dja
 - **Public repos (non-fork):** 31
 - **Total stars (across public non-fork repos):** 69
 - **Total forks (across public non-fork repos):** 16
-- **Contributions (last 12 months):** 274
+- **Contributions (last 12 months):** 195
 - **Followers:** 14  |  **Following:** 3
 
 **Top repos by stars:**
